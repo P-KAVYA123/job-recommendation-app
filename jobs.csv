@@ -1,0 +1,7 @@
+Job_Role,Category,Skills
+Data Analyst,Data,Python SQL Excel Statistics
+Data Scientist,Data,Python Pandas MachineLearning Statistics SQL
+Machine Learning Engineer,Data,Python NumPy Pandas Scikit-learn
+Python Developer,Software,Python Django Flask SQL
+Web Developer,Software,HTML CSS JavaScript React
+Cloud Engineer,Cloud,AWS Docker Linux Python
